@@ -7,6 +7,7 @@
 :root,:root[data-theme="light"]{--bg:#f5f4f0;--card:#fdfdfb;--tx:#262522;--mut:#6d6a63;--bd:#dedbd3;--ac:#3a63bf;--ok:#23794a;--okb:#e3f2e9;--no:#b5453a;--nob:#f9e6e3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 :root[data-theme="dark"]{--bg:#1c1d1b;--card:#262825;--tx:#e6e6e0;--mut:#a3a49c;--bd:#3a3c37;--ac:#7fa5f5;--ok:#63c48d;--okb:#203528;--no:#e48478;--nob:#3d2724;color-scheme:dark}
 :root[data-theme="sepia"]{--bg:#f2eadc;--card:#faf5ea;--tx:#3b3328;--mut:#7d7060;--bd:#dfd2bc;--ac:#8a6240;--ok:#3d7a52;--okb:#e3ecdd;--no:#a84c3f;--nob:#f2dfd7;color-scheme:light}
+:root[data-theme="midnight"]{--bg:#16182b;--card:#1f223b;--tx:#e4e6f5;--mut:#a2a7c9;--bd:#363b5c;--ac:#8e9dff;--ok:#6fd3a8;--okb:#1c3b34;--no:#f08c9a;--nob:#422936;color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;padding-right:54px;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .themebar{position:fixed;right:10px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:9px;padding:8px;background:var(--card);border:1px solid var(--bd);border-radius:999px;box-shadow:0 4px 16px rgba(0,0,0,.12)}
@@ -15,6 +16,7 @@ body{margin:0;padding-right:54px;background:var(--bg);color:var(--tx);font:16px/
 .themebar button[data-t="light"]{background:linear-gradient(135deg,#fdfdfb 50%,#e9e6de 50%)}
 .themebar button[data-t="dark"]{background:linear-gradient(135deg,#262825 50%,#141513 50%)}
 .themebar button[data-t="sepia"]{background:linear-gradient(135deg,#f5e8d2 50%,#d5bd98 50%)}
+.themebar button[data-t="midnight"]{background:linear-gradient(135deg,#1f223b 50%,#5a4fa3 50%)}
 .themebar button::after{content:attr(data-label);position:absolute;right:calc(100% + 10px);top:50%;transform:translateY(-50%);white-space:nowrap;background:var(--tx);color:var(--bg);font-size:12px;padding:4px 8px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity .15s}
 .themebar button:hover::after{opacity:1}
 header{background:var(--card);border-bottom:1px solid var(--bd);position:sticky;top:0;z-index:10}
@@ -41,6 +43,7 @@ button:disabled{opacity:.5;cursor:default}
   <button type="button" data-t="light" data-label="Светлая" title="Светлая тема" aria-label="Светлая тема"></button>
   <button type="button" data-t="dark" data-label="Тёмная" title="Тёмная тема" aria-label="Тёмная тема"></button>
   <button type="button" data-t="sepia" data-label="Сепия" title="Тёплая тема (сепия)" aria-label="Тёплая тема (сепия)"></button>
+  <button type="button" data-t="midnight" data-label="Полуночный" title="Полуночный сине-фиолетовый" aria-label="Полуночный сине-фиолетовый"></button>
 </aside>
 <header><div class="hd"><h1>📚 Тесты по предметам</h1>
 <nav>
